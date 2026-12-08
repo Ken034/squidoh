@@ -151,15 +151,9 @@ footer.site p { margin: 6px 0; }
 
 small.meta { color: var(--muted); font-size: .82rem; }
 
-.contact {
-  margin: 26px 0 8px; border: 1px solid var(--line); border-radius: 10px;
-  padding: 16px 18px; background: linear-gradient(135deg, #eef3f8 0%, #fbf4dd 100%);
-}
-.contact h2 { margin: 0 0 6px; padding: 0; border: none; font-size: 1.15rem; }
-.contact p { margin: 6px 0; font-size: .95rem; }
-.contact .privacy { color: var(--muted); font-size: .85rem; }
+.contact { margin: 26px 0 8px; }
 .btn {
-  display: inline-block; margin-top: 10px; background: var(--navy); color: #fff;
+  display: inline-block; background: var(--navy); color: #fff;
   font-weight: 700; padding: 10px 22px; border-radius: 999px; text-decoration: none;
   box-shadow: 0 2px 0 rgba(14, 42, 71, .25);
 }
